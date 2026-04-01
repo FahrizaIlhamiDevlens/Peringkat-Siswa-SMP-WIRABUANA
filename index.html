@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+/* Hanya untuk mode cetak */
+@media print {
+  button {
+    display: none; /* tombol hilang saat dicetak */
+  }
+
+  input {
+    border: none; /* input jadi rapi tanpa kotak */
+    font-size: 14px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    border: 1px solid black;
+    padding: 8px;
+  }
+
+  h3.hasilNilai {
+    margin: 0;
+  }
+}
+</style>
+</head>
+<body>
+  <nav class="navbar">
+    <h1>SEKOLAH WIRABUANA</h1>
+  </nav>
+    <table>
+    <tr>
+        <th>Nama</th>
+        <th>Kelas</th>
+        <th>Nilai</th>
+        <th>Peringkat</th>
+    </tr>
+
+    <!-- BARIS 1 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 2 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 3 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 4 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 5 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 6 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+
+    <!-- BARIS 7 -->
+    <tr>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td>
+            <input type="number" class="masukNilai">
+            <button onclick="tampilNilai(this)">Klik</button>
+        </td>
+        <td><h3 class="hasilNilai"></h3></td>
+    </tr>
+</table>
+<button onclick="window.print()">Cetak / Save PDF</button>
+    <script src="script.js"></script>
+</body>
+</html>

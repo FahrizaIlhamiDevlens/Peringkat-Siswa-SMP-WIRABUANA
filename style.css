@@ -1,0 +1,118 @@
+/* ===== GLOBAL STYLE ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+/* ===== TABLE STYLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: linear-gradient(90deg, #43e97b, hsl(169, 75%, 86%));
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+input[type="text"], input[type="number"] {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 90%;
+    font-size: 14px;
+}
+
+/* ===== BUTTON STYLE ===== */
+button {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* ===== HASIL NILAI ===== */
+.hasilNilai {
+    font-weight: bold;
+    text-align: center;
+    color: #ff5722;
+}
+
+/* ===== PRINT ===== */
+@media print {
+    button {
+        display: none; /* tombol hilang saat print */
+    }
+
+    input {
+        border: none;
+        font-size: 14px;
+        width: auto;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 1px solid black;
+        padding: 8px;
+    }
+
+    h3.hasilNilai {
+        margin: 0;
+    }
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    .navbar {
+        display: none; /* navbar hilang saat print */
+    }
+}
